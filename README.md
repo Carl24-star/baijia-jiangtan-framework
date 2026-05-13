@@ -31,13 +31,13 @@
 ### Claude Code
 
 ```bash
-npx skills add swu586115-blip/baijia-jiangtan-framework
+npx skills add Carl24-star/baijia-jiangtan-framework
 ```
 
 或手动安装：
 
 ```bash
-git clone https://github.com/swu586115-blip/baijia-jiangtan-framework.git
+git clone https://github.com/Carl24-star/baijia-jiangtan-framework.git
 # 将目录放入 .claude/skills/ 并确保 Claude Code 能读取
 ```
 
@@ -92,4 +92,4 @@ MIT
 ## 作者
 
 - 创建者：[花叔](https://x.com/AlchainHust) · 女娲 Skill造人术
-- GitHub：[swu586115-blip](https://github.com/swu586115-blip)
+- GitHub：[Carl24-star](https://github.com/Carl24-star)
